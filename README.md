@@ -22,6 +22,15 @@ I taught myself to code, and I learn a thing by shipping something that uses it.
   </tr>
 </table>
 
+## Must-have skills
+
+The agent skills I install first. Each repo holds skills that Claude Code, Codex and other agents can load.
+
+| Skills | What they do |
+| --- | --- |
+| [Agentic OS](https://github.com/Jeff-Kazzee/agentic-os) | One board where I and every agent talk, ask for approval, claim tasks and hand off work. It comes with a wiki the agents maintain and a ladder of what an agent may do alone. |
+| [GitHub skills](https://github.com/Jeff-Kazzee/github-skills) | 14 skills for GitHub work: commits, pull requests, reviews, issues, releases and READMEs, each modeled on the best examples I could find. |
+
 ## A company licensed my guides
 
 I wrote [66 plain-English beginner guides](https://github.com/Jeff-Kazzee/zo-computer-101-guides) for Zo Computer and published them free. Zo Computer paid to license them as inspiration for its [official tutorials](https://www.zo.computer/tutorials). The guides stay free, and my name stays on them. I wrote down [how it happened](https://jeffkazzee.dev/blog/a-company-paid-me-for-guides-i-gave-away/).
