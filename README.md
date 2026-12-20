@@ -38,7 +38,7 @@ Code Guidance is how I want work done. Agentic OS is where local agents track wh
 
 ### Why I’m using less Claude
 
-Anthropic says [the next public Opus will block pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research), but its own research models won’t face that limit. The risk doesn’t disappear when the researcher works for Anthropic. Give universities and independent researchers a way to apply for supervised access. Until then, I’m going to rely less on Claude.
+Anthropic says [the next public Opus will block pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research), but its own research models won’t face that limit. The risk doesn’t disappear when the researcher works for Anthropic. Give universities and independent researchers a way to apply for supervised access. Until then, my goal is to rely less on Claude and eventually have zero dependency on Anthropic models.
 
 ## Find me
 
