@@ -37,6 +37,7 @@ I wrote [66 plain-English beginner guides](https://github.com/Jeff-Kazzee/zo-com
 
 ## How I work
 
+- I keep [Code Guidance](https://github.com/Jeff-Kazzee/code-guidance) as a reference for developers and coding agents: JavaScript, React, Astro, Svelte, Docker, and GitHub workflows.
 - I build with AI coding agents every day, and I review what they write.
 - I write down each design decision. Kept has [24 decision records](https://github.com/Jeff-Kazzee/kept/tree/prod/docs/decisions), one for each choice and each review round.
 - I let code check what a model says. In [Kept](https://github.com/Jeff-Kazzee/kept#readme), a quote must appear word for word in the message, or the app throws it out.
