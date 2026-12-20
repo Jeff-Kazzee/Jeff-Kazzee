@@ -22,7 +22,7 @@ A local workspace and second brain for my coding agents. The board tracks tasks,
 
 ### [PS5 Agent Remote](https://github.com/Jeff-Kazzee/ps5-agent-remote)
 
-An accessibility tool for people who find a standard PS5 controller hard to use. You can navigate the console with on-screen buttons in a browser or ask an agent to handle specific inputs. It runs on Windows over Remote Play on your local network.
+An accessibility tool for people who find a standard PS5 controller hard to use. Click the on-screen controls with a mouse, or tell a connected AI assistant what you want the PS5 to do, like open a game or navigate a menu. It runs on Windows over Remote Play on your local network.
 
 [![PS5 Agent Remote showing a live console view, store search, and on-screen controls](assets/profile/ps5-agent-remote.jpg)](https://github.com/Jeff-Kazzee/ps5-agent-remote)
 
