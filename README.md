@@ -36,6 +36,10 @@ I wrote 66 free beginner guides for Zo Computer. Zo licensed them as inspiration
 
 Code Guidance is how I want work done. Agentic OS is where local agents track what’s happening and what needs a decision. [GitHub Skills](https://github.com/Jeff-Kazzee/github-skills) gives agents runnable workflows for commits, pull requests, reviews, and releases.
 
+### Why I’m using less Claude
+
+Anthropic says [the next public Opus will block pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research), but its own research models won’t face that limit. The risk doesn’t disappear when the researcher works for Anthropic. Give universities and independent researchers a way to apply for supervised access. Until then, I’m going to rely less on Claude.
+
 ## Find me
 
 [jeffkazzee.dev](https://jeffkazzee.dev) · [Writing](https://jeffkazzee.substack.com) · [Email](mailto:jeffkazzee@gmail.com)
