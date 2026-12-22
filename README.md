@@ -14,11 +14,11 @@ My working reference for developers and coding agents. It explains how I approac
 
 [![Code Guidance’s public index of engineering guides, GitHub checks, and project notes](assets/profile/code-guidance.jpg)](https://github.com/Jeff-Kazzee/code-guidance)
 
-### [Agentic OS](https://github.com/Jeff-Kazzee/agentic-os)
+### [Agent OS](https://github.com/Jeff-Kazzee/agent-os)
 
-A local workspace and second brain for my coding agents. The board tracks tasks, approvals, and handoffs. An agent-maintained wiki holds decisions and lessons so the next session doesn’t have to start from scratch.
+A template for one private repo where your coding agents start, whichever project they’re working on. It tells them where each project lives and how a job starts and ends. A script lists any work that isn’t on GitHub yet. Copy it, and your agent sets it up with you.
 
-<a href="https://github.com/Jeff-Kazzee/agentic-os"><img src="assets/profile/agentic-os.jpg" width="380" alt="Agentic OS board showing a sample tool approval with Allow and Deny buttons"></a>
+[![Agent OS’s README table listing its short Markdown files and one backup-check script](assets/profile/agent-os.jpg)](https://github.com/Jeff-Kazzee/agent-os)
 
 ### [PS5 Agent Remote](https://github.com/Jeff-Kazzee/ps5-agent-remote)
 
@@ -34,7 +34,7 @@ I wrote 66 free beginner guides for Zo Computer. Zo licensed them as inspiration
 
 ## How the tools fit together
 
-Code Guidance is how I want work done. Agentic OS is where local agents track what’s happening and what needs a decision. [GitHub Skills](https://github.com/Jeff-Kazzee/github-skills) gives agents runnable workflows for commits, pull requests, reviews, and releases.
+Code Guidance is how I want work done. Agent OS shows agents where each project lives and what isn’t backed up. [GitHub Skills](https://github.com/Jeff-Kazzee/github-skills) gives agents runnable workflows for commits, pull requests, reviews, and releases.
 
 ### Why I’m using less Claude
 
